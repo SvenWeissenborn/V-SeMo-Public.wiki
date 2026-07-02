@@ -69,7 +69,7 @@ Ein per URL übergebener Wert überschreibt den jeweiligen Default.
 | `showSetSectorsToRing` | `1` | Button zum automatischen Zusammensetzen der euklidischen Sektoren zu einem Ring |
 | `showAddCurvedLine` | `1` | Button für krumme (gekrümmte) Linien anzeigen |
 | `showAddVector` | `1` | Button zum Zeichnen von Vektoren anzeigen |
-| `showAreaSector` | `globe` oder `earth` | Button für die Sektorfläche anzeigen |
+| `showAreaSector` | `globe` oder `earth` | Button für die Sektorfläche anzeigen (Referenzgröße eines 30 cm Globus bzw. der Erdkugel) |
 | `showVerticesOn` | `1` | Button für die Anzeige der Sektor-Eckpunkte (Vertices) anzeigen |
 | `showAutoSet` | `1` | Button für automatisches Zusammensetzen entlang einer Geodäte einschalten |
 | `showAutoComplete` | `1` | Button zur automatischen Vervollständigung anzeigen |
