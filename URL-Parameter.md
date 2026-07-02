@@ -56,7 +56,7 @@ Ein per URL übergebener Wert überschreibt den jeweiligen Default.
 | Parameter | Werte | Wirkung |
 |---|---|---|
 | `textured` | `1` | Erdkarten-Textur einschalten (**nur** bei der Kugel-Geometrie sinnvoll) |
-| `textureColored` | `1` | Erdkarten-Textur farbig darstellen (Hinweis im Code: dann ist es Nordafrika) |
+| `textureColored` | `1` | Erdkarten-Textur farbig darstellen |
 | `goThroughStar` | `1` | Aktiviert einen Spezialmodus, um "durch den Stern hindurchzugehen" (Lorentz-Transformation-nahes Feature, im Code nicht weiter kommentiert) |
 | `geodesicsLightLike` | `1` | Geodäten als lichtartig (im Sinne der Raumzeit-Modelle) behandeln |
 
