@@ -31,7 +31,7 @@ Definiert in `url_variables.js`. Die gebräuchlichsten:
 |---|---|
 | `showExerciseBox=1` | Übungsbox einblenden |
 | `buildStartMarks=1` | Start-Marken (siehe Parameter-File) beim Laden anzeigen |
-| `lang=de` / `lang=en` | Sprache der Exercise-Box-Texte |
+| `lang=de` / `lang=en` | Sprache des Applets |
 
 Eine vollständige Referenz aller URL-Parameter steht auf der Seite **[[URL-Parameter]]**.
 
