@@ -12,6 +12,7 @@ Dieses Wiki dokumentiert die interne Struktur des Repos für alle, die neue Szen
 - **[[Parameter-Files]]** – Wie `.py`-Runner-Skripte und `.js`-Parameter-Files zusammenhängen, wie man ein neues Szenario anlegt
 - **[[Geometrie-Module]]** – Referenz aller Geometrie-Module (Kugel, Schwarzschild, Torus, …) und wie man ein eigenes schreibt
 - **[[Exercise-Boxen]]** – Aufbau der Übungs-/Exercise-Dateien, alle Felder und Bedingungstypen
+- **[[URL-Parameter]]** – Referenz aller URL-Parameter (`?showExerciseBox=1&...`)
 
 ## Kurzüberblick über den Aufbau
 

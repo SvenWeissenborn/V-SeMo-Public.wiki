@@ -33,8 +33,7 @@ Definiert in `url_variables.js`. Die gebräuchlichsten:
 | `buildStartMarks=1` | Start-Marken (siehe Parameter-File) beim Laden anzeigen |
 | `lang=de` / `lang=en` | Sprache der Exercise-Box-Texte |
 
-Eine vollständige Referenz aller URL-Parameter steht noch aus (siehe README) – bei Bedarf
-gerne als eigene Wiki-Seite ergänzen.
+Eine vollständige Referenz aller URL-Parameter steht auf der Seite **[[URL-Parameter]]**.
 
 ## Weiterführend
 
