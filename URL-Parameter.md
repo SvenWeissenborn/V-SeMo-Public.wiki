@@ -101,13 +101,3 @@ Ein per URL übergebener Wert überschreibt den jeweiligen Default.
 ```
 http://localhost:8080/sp_map.html?showExerciseBox=1&buildStartMarks=1&lang=de
 ```
-
-## Hinweis
-
-Diese Liste ist 1:1 aus den Kommentaren in `url_variables.js` sowie den zugehörigen
-Variablennamen abgeleitet. Bei Parametern ohne Code-Kommentar (`buildGeodesicTicks`,
-`goThroughStar`, `geodesicsLightLike`, `showSaveOption`, `animatedMovingOn`,
-`animatedLineDrawingOn`, `lineEndsAtUnsnappedBorder`, `autoCompleteOnMouseUp`) ist die Wirkung
-aus dem Variablennamen plausibel abgeleitet, aber nicht durch einen Kommentar im Code bestätigt
-– bei Unsicherheit lohnt ein Blick auf die Verwendung der jeweiligen Variable in
-`v-semo.js` / `v-semo_interface.js`.
