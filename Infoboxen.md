@@ -1,4 +1,4 @@
-# Exercise-Boxen (Übungsboxen)
+# Infoboxen (Übungsboxen)
 
 Dokumentiert Aufbau und Verhalten der Dateien in `exercises/`, ausgewertet von
 `v-semo_exercise_box.js`.
