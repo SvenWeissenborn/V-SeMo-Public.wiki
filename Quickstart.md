@@ -17,7 +17,7 @@ python3 -m http.server 8080
 Dann im Browser öffnen:
 
 ```
-http://localhost:8080/wormhole_circ_3_8.html?showExerciseBox=1&buildStartMarks=1
+http://localhost:8080/sp_map.html?showExerciseBox=1&buildStartMarks=1
 ```
 
 Es gibt viele weitere `*.html`-Dateien im Repo-Root zum Ausprobieren – jede referenziert ein
@@ -38,4 +38,4 @@ Eine vollständige Referenz aller URL-Parameter steht auf der Seite **[[URL-Para
 ## Weiterführend
 
 - **[[Parameter-Files]]** – eigenes Szenario anlegen
-- **[[Exercise-Boxen]]** – eigene Übung anlegen
+- **[[Infoboxen]]** – eigene geführte Aktivitäten anlegen
