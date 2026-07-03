@@ -29,7 +29,8 @@ Definiert in `url_variables.js`. Die gebräuchlichsten:
 
 | Parameter | Wirkung |
 |---|---|
-| `showExerciseBox=1` | Übungsbox einblenden |
+| `showExerciseBox=1` | Infobox einblenden |
+| `buildStartGeodesics=1` | Start-Geodäten (siehe Parameter-File) beim Laden anzeigen |
 | `buildStartMarks=1` | Start-Marken (siehe Parameter-File) beim Laden anzeigen |
 | `lang=de` / `lang=en` | Sprache des Applets |
 
