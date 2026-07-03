@@ -4,5 +4,5 @@
 - [Quickstart](Quickstart)
 - [Parameter-Files](Parameter-Files)
 - [Geometrie-Module](Geometrie-Module)
-- [Info-Boxen](Exercise-Boxen)
+- [Infoboxen](Infoboxen)
 - [URL-Parameter](URL-Parameter)
