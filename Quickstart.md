@@ -20,7 +20,7 @@ Dann im Browser öffnen:
 http://localhost:8080/sp_map.html?showExerciseBox=1&buildStartMarks=1
 ```
 
-Es gibt viele weitere `*.html`-Dateien im Repo-Root zum Ausprobieren – jede referenziert ein
+Es gibt viele weitere `*.html`-Dateien im Repo zum Ausprobieren – jede referenziert ein
 eigenes Parameter-File aus `parameter_files/` und optional ein Exercise-File aus `exercises/`.
 
 ## Wichtige URL-Parameter
