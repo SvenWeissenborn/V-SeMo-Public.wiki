@@ -10,7 +10,7 @@ Dieses Wiki dokumentiert die interne Struktur des Repos für alle, die neue Appl
 - **[[Quickstart]]** – Repo lokal zum Laufen bringen
 - **[[Parameter-Files]]** – Wie `.py`-Skripte und `.js`-Parameter-Files zusammenhängen, wie man die Daten für ein neues Applet anlegt
 - **[[Geometrie-Module]]** – Referenz aller Geometrie-Module (Kugel, Schwarzschild, Torus, …) und wie man ein eigenes schreibt
-- **[[Info-Boxen]]** – Aufbau der Übungs-Dateien, alle Felder und Bedingungstypen für geführte Aktivitäten
+- **[[Infoboxen]]** – Aufbau der Übungs-Dateien, alle Felder und Bedingungstypen für geführte Aktivitäten
 - **[[URL-Parameter]]** – Referenz aller URL-Parameter (`?showExerciseBox=1&...`)
 
 ## Kurzüberblick über den Aufbau
