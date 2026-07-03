@@ -1,7 +1,7 @@
 # Parameter-Files erstellen
 
-Beschreibt, wie die Dateien in `parameter_files/` zusammenhängen und wie man ein neues
-Sektormodell-Szenario anlegt. Die einzelnen Geometrie-Module (Kugel, Schwarzschild, Torus, …)
+Beschreibt, wie die Dateien in `parameter_files/` zusammenhängen und wie man einen neuen Datensatz
+für ein Applet anlegt. Die einzelnen Geometrie-Module (Kugel, Schwarzschild, Torus, …)
 sind auf der Seite **[[Geometrie-Module]]** dokumentiert.
 
 ## 1. Zwei Dateitypen pro Szenario
@@ -10,17 +10,17 @@ Jedes Szenario besteht aus einem Paar:
 
 | Datei | Rolle |
 |---|---|
-| `parameter_files/<name>.py` | **Runner-Skript.** Wird einmalig lokal mit Python ausgeführt. Setzt alle Parameter und ruft ein Geometrie-Modul auf. |
+| `parameter_files/<name>.py` | **Python-Skript.** Wird einmalig lokal mit Python ausgeführt. Setzt alle Parameter und ruft ein Geometrie-Modul auf. |
 | `parameter_files/<name>.js` | **Generiertes Output-File.** Wird von diesem Skript geschrieben und anschließend von der `<name>.html` per `<script src="parameter_files/<name>.js">` eingebunden. |
 
 Die `.js`-Datei wird **nicht von Hand bearbeitet** – sie wird bei jeder Änderung der Parameter
 neu aus dem `.py`-Skript generiert.
 
-## 2. Workflow: neues Szenario anlegen
+## 2. Workflow: neuen Datensatz anlegen
 
 1. Bestehendes Runner-Skript als Vorlage kopieren, z. B. `parameter_files/sp.py` →
-   `parameter_files/mein_szenario.py` (Kugel-/Sphären-Geometrie) oder `parameter_files/to.py`
-   (Torus).
+   `parameter_files/mein_szenario.py` (Kugel-Geometrie; Sektoranordnung in Zeilen und Spalten) oder `parameter_files/bl.py`
+   (ringförmige Sektoranordnung).
 2. `filename = "mein_szenario.js"` anpassen.
 3. Parameter setzen (allgemeine Parameter siehe Abschnitt 3 unten, geometriespezifische siehe
    **[[Geometrie-Module]]**).
@@ -32,9 +32,9 @@ neu aus dem `.py`-Skript generiert.
    → erzeugt `mein_szenario.js`.
 5. Neue oder kopierte `mein_szenario.html` anlegen und dort einbinden (siehe Abschnitt 5).
 
-## 3. Aufbau eines Runner-Skripts
+## 3. Aufbau eines Python-Skripts
 
-Beispiel `sp.py` (Kugel-/Sphären-Modell):
+Beispiel `sp.py` (Kugel-Modell):
 
 ```python
 import kugelmetrik as km
@@ -89,7 +89,7 @@ gtmv.startprocess(filename, lorentzTransform, sectorValues, startGeodesicsSector
 print('done')
 ```
 
-### Gemeinsame Parameter (in praktisch allen Runner-Skripten)
+### Gemeinsame Parameter (in praktisch allen Python-Skripten)
 
 | Variable | Bedeutung |
 |---|---|
@@ -149,7 +149,7 @@ Der von `buildSectors()` geschriebene Teil legt pro Sektor u. a. folgende Arrays
 sec_name              // Anzeigename/-nummer des Sektors
 sec_fill              // Füllfarbe (i. d. R. 'white')
 sec_ID                // eindeutige Sektor-ID (0-basiert)
-sec_type              // optionale Zusatzmarkierung (z. B. für Spezialsektoren)
+sec_type              // optionale Zusatzmarkierung
 sec_fontSize
 sec_height / sec_width
 sec_coords            // Eckpunkte des Sektor-Polygons (Trapez), 8 Werte: x1,y1,x2,y2,x3,y3,x4,y4
@@ -185,4 +185,4 @@ Variablen (`sec_*`, `startSectors`, …) direkt verwendet.
 ## Weiterführend
 
 - **[[Geometrie-Module]]** – alle Module im Detail, eigenes Modul schreiben
-- **[[Exercise-Boxen]]** – Übungsbox für das neue Szenario anlegen
+- **[[Infoboxen]]** – Infobox für eine neue geführte Aktivität anlegen
