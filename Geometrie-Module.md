@@ -1,6 +1,6 @@
 # Geometrie-Module
 
-Referenz d Geometrie-Module in `parameter_files/`. Jedes Modul stellt eine Funktion
+Referenz der Geometrie-Module in `parameter_files/`. Jedes Modul stellt eine Funktion
 `buildSectors(...)` bereit, die von einem Python-Skript aufgerufen wird (siehe
 **[[Parameter-Files]]**). Rückgabewert ist immer `sectorValues`.
 
