@@ -18,7 +18,7 @@ neu aus dem `.py`-Skript generiert.
 
 ## 2. Workflow: neuen Datensatz anlegen
 
-1. Bestehendes Runner-Skript als Vorlage kopieren, z. B. `parameter_files/sp.py` →
+1. Bestehendes Python-Skript als Vorlage kopieren, z. B. `parameter_files/sp.py` →
    `parameter_files/mein_szenario.py` (Kugel-Geometrie; Sektoranordnung in Zeilen und Spalten) oder `parameter_files/bl.py`
    (ringförmige Sektoranordnung).
 2. `filename = "mein_szenario.js"` anpassen.
